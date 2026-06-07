@@ -6,6 +6,6 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
-	<classpathentry kind="lib" path="C:/Users/pouke/OneDrive/Desktop/Robotcode/libs/robocode.jar"/>
+	<classpathentry kind="lib" path="libs/robocode.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
